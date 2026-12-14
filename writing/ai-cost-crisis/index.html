@@ -17,8 +17,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <script>
   (function () {
     try {
@@ -498,11 +498,11 @@
 
   /* chrome from the site stylesheet; article typography aligned to it */
   body { font-family: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif; }
-  .prose h1, .prose h2, .prose h3, .deck { font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; letter-spacing: -0.02em; }
+  .prose h1, .prose h2, .prose h3, .deck { font-family: 'Fraunces', Georgia, serif; letter-spacing: -0.02em; }
 
   /* article text on the site's faces */
   .prose, .prose p, .prose li, .deck, .article-meta, .img-caption, .stat-callout { font-family: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif; }
-  .prose h1, .prose h2, .prose h3 { font-family: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif; letter-spacing: -0.02em; }
+  .prose h1, .prose h2, .prose h3 { font-family: 'Fraunces', Georgia, serif; letter-spacing: -0.02em; }
   header.nav .wrap, footer.foot .wrap { max-width: 1312px; padding-left: 32px; padding-right: 32px; }
   @media (max-width: 900px) { header.nav .wrap, footer.foot .wrap { padding-left: 20px; padding-right: 20px; } }
 </style>
@@ -514,7 +514,7 @@
     <a class="name" href="/">Milan Khanal</a>
     <nav class="links" aria-label="Site">
       <a href="/work">Work</a>
-      <a href="/lab">Lab</a>
+      <a href="/lab">Projects</a>
       <a href="/writing" class="on">Writing</a>
       <a href="/about">About</a>
     </nav>
@@ -658,7 +658,7 @@
 
       <p>The risk isn&rsquo;t just a wrong answer. It&rsquo;s <strong>data lineage</strong>. When an orchestrator pulls from three systems, weighs a policy, and drafts an action, the chain of reasoning has to be auditable. Otherwise you&rsquo;re one regulatory question away from not being able to explain why the system told a customer what it did. A human reviewer at the Tier 3 gate isn&rsquo;t just a safety net; they&rsquo;re the anchor that makes the rest of the tier legally defensible.</p>
 
-      <p>The working prototype where I&rsquo;ve been implementing this pattern is <a href="/tradepilot/" class="inline">TradePilot</a>. It&rsquo;s the place where the HOTL gate actually lives in code: drafts are generated automatically, but a human signs off before anything touches a client portfolio.</p>
+      <p>The working prototype where I&rsquo;ve been implementing this pattern is <a href="/tradepilot/" class="inline">TradePilot</a>. It&rsquo;s the place where the HOTL gate actually lives in code: drafts are generated automatically, but a human signs off before any supply chain mitigation action leaves the system.</p>
 
       <a href="/tradepilot/" class="related-work-card" data-reveal>
         <span class="rw-eyebrow">Related prototype</span>
@@ -666,7 +666,7 @@
           <span>TradePilot</span>
           <span class="rw-arrow">&rarr;</span>
         </span>
-        <p class="rw-body">Where the Tier 3 HOTL pattern lives in practice. Multi-agent orchestration for high-reasoning financial workflows, with a human checkpoint before any action leaves the system.</p>
+        <p class="rw-body">Where the Tier 3 HOTL pattern lives in practice. Multi-agent orchestration for supply chain risk workflows, with a human checkpoint before any action leaves the system.</p>
       </a>
 
       <!-- ═══════════════ SECTION 4 ═══════════════ -->
@@ -707,14 +707,13 @@
       <a href="/writing" class="back-link" data-reveal>&larr; Back to Writing</a>
 
       <div class="cta-block" data-reveal>
-        <span class="eyebrow">Get in touch</span>
-        <h2>Scoping a complexity router, or trying to rescue an AI footprint that&rsquo;s already burning?</h2>
+        <span class="eyebrow">Notes &amp; discussion</span>
+        <h2>Working through model routing or human-in-the-loop checkpoints on an enterprise workflow?</h2>
         <ul class="cta-lines">
-          <li>&rarr; Mapping traffic to tiers on an existing gen AI deployment.</li>
-          <li>&rarr; Designing the boundary between rules, SLMs, and frontier models.</li>
-          <li>&rarr; Designing a Tier 3 HOTL checkpoint that teams will actually use.</li>
+          <li>&rarr; Mapping traffic cleanly between deterministic rules, smaller models, and frontier models.</li>
+          <li>&rarr; Designing Tier 3 human approval checkpoints that teams actually trust and use.</li>
         </ul>
-        <a class="cta-btn" href="mailto:milan.khanal25@gmail.com">Get in touch</a>
+        <a class="cta-btn" href="mailto:milan.khanal25@gmail.com">Email me</a>
       </div>
 
     </article>
@@ -724,7 +723,7 @@
 <footer class="foot">
   <div class="wrap">
     <span>© 2026 Milan Khanal · Dallas, TX</span>
-    <span><a href="/work">Work</a> · <a href="/lab">Lab</a> · <a href="/writing">Writing</a> · <a href="/about">About</a></span>
+    <span><a href="/work">Work</a> · <a href="/lab">Projects</a> · <a href="/writing">Writing</a> · <a href="/about">About</a></span>
   </div>
 </footer>
 

@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lab · Milan Khanal</title>
+<title>Projects · Milan Khanal</title>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="Independent projects: Agent Crossview, TalentPilot, TradePilot. Texas Tech coursework: NewsLens. Site pilots: Timur, TidePool and Sill &amp; Shade Co.">
-<meta property="og:title" content="Lab · Milan Khanal">
-<meta property="og:description" content="Independent projects: Agent Crossview, TalentPilot, TradePilot. Texas Tech coursework: NewsLens. Site pilots: Timur, TidePool and Sill &amp; Shade Co.">
+<meta name="description" content="Independent AI projects and coursework by Milan Khanal: Agent Crossview, TalentPilot, NewsLens, Claude usage audit, God's Eye View open-source fix, and TradePilot.">
+<meta property="og:title" content="Projects · Milan Khanal">
+<meta property="og:description" content="Independent AI projects, log audits, open-source work, and Texas Tech Human-Centered AI coursework by Milan Khanal.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://milankhanal.com/lab">
 <meta property="og:image" content="https://milankhanal.com/content/share.jpg">
@@ -17,8 +17,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=2">
 </head>
 <body>
 <header class="nav">
@@ -26,7 +26,7 @@
     <a class="name" href="/">Milan Khanal</a>
     <nav class="links" aria-label="Site">
       <a href="/work">Work</a>
-      <a href="/lab" class="on">Lab</a>
+      <a href="/lab" class="on">Projects</a>
       <a href="/writing">Writing</a>
       <a href="/about">About</a>
     </nav>
@@ -41,95 +41,98 @@
   <section class="page-head">
     <div class="wrap noimg">
       <div>
-        <div class="mono crumb"><a href="/">Home</a> / Lab</div>
-        <h1 class="display">Lab</h1>
-        <p class="lead">Things I've built, mostly on the side, about a domain, a stack, or how a small team can ship faster. Every one states its data status on its own screen.</p>
+        <div class="mono crumb"><a href="/">Home</a> / Projects</div>
+        <h1 class="display">Projects</h1>
+        <p class="lead">Independent tools, evaluations, and coursework built by directing AI coding tools under upfront stop rules. Every project states its real status and data scope up front.</p>
       </div>
     </div>
   </section>
-  <section class="section" id="independent">
+
+  <section class="section" id="shipped">
     <div class="wrap">
       <div class="section-head">
-        <h2 class="display">Independent projects</h2>
+        <h2 class="display">Shipped &amp; tested</h2>
+        <span class="mono">Flagship builds &amp; capstone</span>
       </div>
       <div class="grid three">
-        <article class="card">
-          <a href="/talentpilot" tabindex="-1" aria-hidden="true"><img src="/content/previews/talentpilot.jpg" alt="TalentPilot's call plan for a sample candidate" loading="lazy"></a>
-          <div class="row"><h3 class="display">TalentPilot</h3><span class="mono">Tested Oct 2026</span></div>
-          <p>Helps a staffing recruiter prepare for a screening call, run it, and hand it off. It never scores or ranks a candidate.</p>
-          <a class="more" href="/talentpilot">See how it was tested</a>
-        </article>
-        <article class="card">
-          <a href="/crossview" tabindex="-1" aria-hidden="true"><img src="/content/previews/crossview.jpg" alt="Agent Crossview: setup layers, a week's cost receipt, skills, connectors and a smaller-model suggestion" loading="lazy"></a>
+        <article class="card card--flagship">
+          <a href="/crossview" tabindex="-1" aria-hidden="true"><img class="card-media" src="/content/previews/crossview.jpg" alt="Agent Crossview: setup layers, a week's cost receipt, skills, connectors and a smaller-model suggestion" loading="lazy"></a>
+          <span class="tag">Independent project</span>
           <div class="row"><h3 class="display">Agent Crossview</h3><span class="mono">Runs on my Mac</span></div>
-          <p>A local view on my Mac of how Claude Code, Codex, and Cowork are set up, what they reach, and what they cost. It started with my own frustration: frequent rework, or Claude Code and Codex not following the instructions or skills I thought they were supposed to be running. My $28 week of work (Nov 23 to 29) would have cost about $972 if paid per use.</p>
+          <p>A local view of how Claude Code, Codex, and Antigravity are set up, what they reach, and what they cost. Started from my own frustration with hidden rework and rule drift. My $28 week of work (Nov 23 to 29) would have cost about $972 at pay-per-use rates.</p>
           <a class="more" href="/crossview">See what it shows and how it was built</a>
         </article>
-        <article class="card">
-          <a href="/tradepilot" tabindex="-1" aria-hidden="true"><img src="/content/previews/tradepilot.jpg" alt="TradePilot" loading="lazy"></a>
-          <div class="row"><h3 class="display">TradePilot</h3><span class="mono">Built Jan 2026 · sample data</span></div>
-          <p>A five-agent orchestration prototype for supply chain risk. The business rules, user requirements, and human-in-the-loop override controls show how automated systems can surface transparent, audit-ready decision packages.</p>
-          <a class="more" href="/tradepilot">Open the prototype</a>
+        <article class="card card--flagship">
+          <a href="/talentpilot" tabindex="-1" aria-hidden="true"><img class="card-media" src="/content/previews/talentpilot.jpg" alt="TalentPilot's call plan for a sample candidate" loading="lazy"></a>
+          <span class="tag">Independent project</span>
+          <div class="row"><h3 class="display">TalentPilot</h3><span class="mono">Tested Oct 2026</span></div>
+          <p>Helps a staffing recruiter prepare for a screening call, run it, and hand it off. Never scores or ranks a candidate; code checks every quote against the resume. Repositioned on the workflow when blind testing showed a plain prompt matched the summary.</p>
+          <a class="more" href="/talentpilot">See how it was tested</a>
         </article>
-      </div>
-      <div class="quote lab-quote">
-        <figure class="box">
-          <blockquote class="q display">"An outstanding project... demonstrating an intentional focus on trust, transparency, and traceability that truly reflects human-centered leadership."</blockquote>
-          <figcaption class="who"><b>Dr. Melanie Schmitt</b>Texas Tech University, on <a href="/tradepilot" style="text-decoration: none;">TradePilot</a></figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-  <section class="section" id="coursework">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="display">Texas Tech coursework</h2>
-        <span class="mono">B.S. Human-Centered AI</span>
-      </div>
-      <div class="grid three">
-        <article class="card">
-          <a href="/newslens" tabindex="-1" aria-hidden="true"><img src="/content/previews/newslens.jpg" alt="NewsLens" loading="lazy"></a>
-          <div class="row"><h3 class="display">NewsLens</h3><span class="mono">Live · sample data</span></div>
-          <p>A staged-transparency news prototype. I built the evaluation it was assessed against: Amershi's interaction guidelines, Liao's explainability checklist, and persona walkthroughs. Illustrative sample data, not a live extraction.</p>
+        <article class="card card--flagship">
+          <a href="/newslens" tabindex="-1" aria-hidden="true"><img class="card-media" src="/content/previews/newslens.jpg" alt="NewsLens comparison view" loading="lazy"></a>
+          <span class="tag">Texas Tech capstone</span>
+          <div class="row"><h3 class="display">NewsLens</h3><span class="mono">95/100 · sample data</span></div>
+          <p>A staged-transparency news prototype evaluated against Microsoft's Amershi interaction guidelines, Liao's explainability checklist, and persona walkthroughs. Illustrative sample data, not a live extraction.</p>
           <a class="more" href="/newslens">Open the prototype</a>
         </article>
       </div>
     </div>
   </section>
-  <section class="section" id="site-pilots">
+
+  <section class="section" id="proof">
     <div class="wrap">
       <div class="section-head">
-        <h2 class="display">Site pilots</h2>
-        <span class="mono">Fictional businesses · built for phones</span>
+        <h2 class="display">Audits, open source &amp; mobile betas</h2>
+        <span class="mono">Additional verified builds</span>
       </div>
-      <div class="grid three pilots">
-        <article class="card pilot">
-          <a class="clip" href="/lab/momo" tabindex="-1" aria-hidden="true"><video data-loop src="/content/previews/timur-loop.mp4" poster="/content/previews/timur-poster.jpg" muted loop playsinline preload="none"></video></a>
-          <div class="body">
-            <h3 class="display">Timur</h3>
-            <span class="mono">Demo · fictional restaurant</span>
-            <a class="more" href="/lab/momo">Open the demo</a>
-          </div>
+      <div class="grid three">
+        <article class="card card--compact">
+          <span class="tag">Log audit · Dec 2026</span>
+          <h3 class="display">Multi-agent workflow &amp; log audit</h3>
+          <p>Audited raw Claude Code logs under fixed definitions, verified by a blind second-AI recount (Antigravity) that matched 100%: 105 active chats, 61 unique silent compactions, and 219 background helper agents in 14 days (up to 40 in one chat).</p>
+          <a class="more" href="/crossview">Related: Agent Crossview</a>
         </article>
-        <article class="card pilot">
-          <a class="clip" href="/lab/reef" tabindex="-1" aria-hidden="true"><video data-loop src="/content/previews/tidepool-loop.mp4" poster="/content/previews/tidepool-poster.jpg" muted loop playsinline preload="none"></video></a>
-          <div class="body">
-            <h3 class="display">TidePool</h3>
-            <span class="mono">Demo · fictional aquarium store</span>
-            <a class="more" href="/lab/reef">Open the demo</a>
-          </div>
+        <article class="card card--compact">
+          <span class="tag">Open source · Merged</span>
+          <h3 class="display">God's Eye View camera fix</h3>
+          <p>Field-tested a fly-to at Kathmandu on Bilawal Sidhu's CesiumJS project (which hit #1 on GitHub Trending), found a global camera-framing bug at elevated cities, and opened PR #118. Merged co-authored inside PR #742 with code written under my direction.</p>
+          <a class="more" href="https://github.com/Mkhanal04">View GitHub profile</a>
         </article>
-        <article class="card pilot">
-          <a class="clip" href="/lab/sill-and-shade/" tabindex="-1" aria-hidden="true"><video data-loop src="/content/previews/sill-shade-loop.mp4" poster="/content/previews/sill-shade-poster.jpg" muted loop playsinline preload="none"></video></a>
-          <div class="body">
-            <h3 class="display">Sill &amp; Shade Co.</h3>
-            <span class="mono">Demo · fictional window treatment company</span>
-            <a class="more" href="/lab/sill-and-shade/">Open the demo</a>
-          </div>
+        <article class="card card--compact">
+          <span class="tag">Mobile · TestFlight beta</span>
+          <h3 class="display">Two iPhone apps in Apple TestFlight</h3>
+          <p>Owned every product decision, user flow, and acceptance check across two independent iOS apps, directing AI coding tools from initial spec through Apple's TestFlight review process.</p>
+          <a class="more" href="/Milan_Khanal_Resume.pdf">See resume summary</a>
         </article>
       </div>
     </div>
   </section>
+
+  <section class="section" id="earlier">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="display">Earlier concept</h2>
+        <span class="mono">Jan 2026 · sample data</span>
+      </div>
+      <div class="grid">
+        <article class="card card--compact">
+          <a href="/tradepilot" tabindex="-1" aria-hidden="true"><img src="/content/previews/tradepilot.jpg" alt="TradePilot" loading="lazy"></a>
+          <span class="tag">Independent project</span>
+          <div class="row"><h3 class="display">TradePilot</h3><span class="mono">Built Jan 2026 · sample data</span></div>
+          <p>A five-agent orchestration prototype for supply chain tariff risk with explicit business rules and human-in-the-loop override controls before any mitigation action leaves the system.</p>
+          <a class="more" href="/tradepilot">Open the prototype</a>
+        </article>
+        <div class="quote" style="display: flex; align-items: stretch;">
+          <figure class="box" style="grid-template-columns: 1fr; gap: 16px; width: 100%;">
+            <blockquote class="q display">"An outstanding project... demonstrating an intentional focus on trust, transparency, and traceability that truly reflects human-centered leadership."</blockquote>
+            <figcaption class="who"><b>Dr. Melanie Schmitt</b>Texas Tech University, on <a href="/tradepilot" style="text-decoration: none;">TradePilot</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section contact" id="contact">
     <div class="wrap two">
       <h2 class="display">Contact</h2>
@@ -137,7 +140,7 @@
         <a class="email" href="mailto:milan.khanal25@gmail.com">milan.khanal25@gmail.com</a>
         <div class="links">
           <a href="https://www.linkedin.com/in/milankhanal41">LinkedIn</a>
-          <a href="https://github.com/Mkhanal04/portfolio">GitHub</a>
+          <a href="https://github.com/Mkhanal04">GitHub</a>
           <a href="https://calendly.com/milan-khanal25/new-meeting">Book a call</a>
           <a href="/Milan_Khanal_Resume.pdf">Resume (PDF)</a>
         </div>
@@ -148,7 +151,7 @@
 <footer class="foot">
   <div class="wrap">
     <span>© 2026 Milan Khanal · Dallas, TX</span>
-    <span><a href="/work">Work</a> · <a href="/lab">Lab</a> · <a href="/writing">Writing</a> · <a href="/about">About</a></span>
+    <span><a href="/work">Work</a> · <a href="/lab">Projects</a> · <a href="/writing">Writing</a> · <a href="/about">About</a></span>
   </div>
 </footer>
 <script src="/assets/site.js"></script>
