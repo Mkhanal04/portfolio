@@ -20,14 +20,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css?v=2">
 <style>
-  .cv-loop{border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:#E8EAEE}
+  .cv-loop{border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--surface)}
   .cv-loop img{display:none;width:100%;height:auto}
   .cv-loop img.on{display:block}
-  .cv-ctl{display:flex;align-items:center;gap:12px;margin-top:12px}
-  .cv-ctl button{width:40px;height:40px;border:1px solid var(--rule-strong);border-radius:50%;background:transparent;color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+  .cv-ctl{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:12px}
+  .cv-ctl button{width:44px;height:44px;border:1px solid var(--rule-strong);border-radius:50%;background:transparent;color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
   .cv-ctl button:hover{background:var(--rule)}
-  .cv-ctl .n{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--ink-2,#555);min-width:44px}
-  .cv-ctl .c{flex:1;font-size:14px;color:var(--ink-2,#555)}
+  .cv-ctl .n{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--muted);min-width:44px}
+  .cv-ctl .c{flex:1 1 220px;font-size:14px;color:var(--muted)}
   .cv-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px}
   .cv-nums div{border-top:1px solid var(--rule-strong);padding-top:12px}
   .cv-nums b{display:block;font-family:'Fraunces',Georgia,serif;font-size:34px;font-weight:500;letter-spacing:-.02em;color:var(--ink)}
